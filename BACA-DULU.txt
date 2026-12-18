@@ -1,0 +1,28 @@
+ALUMNI PORTAL UBHINUS - CAPSTONE PROJECT 1 (LARAVEL 12)
+
+CARA MENJALANKAN
+1. Ekstrak zip ini (klik kanan > Extract All). Jangan dijalankan dari dalam zip.
+2. Klik dua kali JALANKAN.bat. Browser terbuka otomatis di http://127.0.0.1:8000
+   (database sudah berisi data awal, vendor sudah lengkap, tidak perlu composer).
+
+SYARAT: PHP 8.2 atau lebih baru dengan ekstensi pdo_sqlite, mbstring, fileinfo
+(sudah aktif bawaan Laragon dan XAMPP). Cek dengan: php -v
+
+CARA MANUAL (terminal di folder ini)
+  php artisan serve
+
+AKUN UJI
+  admin    admin@ubhinus.test    / admin123     semua akses, hapus data, atur role
+  petugas  petugas@ubhinus.test  / petugas123   dashboard, tambah, ubah, verifikasi
+  alumni   alumni@ubhinus.test   / alumni123    hanya melihat direktori
+
+HALAMAN UNTUK DICOBA
+  /  /login  /register  /direktori-alumni  /dashboard  /kelola/alumni  /kelola/pengguna
+
+FOTO ALUMNI disimpan di folder public/foto (tidak perlu storage:link).
+
+PENGUJIAN OTOMATIS (17 tes)
+  php artisan test
+
+MENGEMBALIKAN DATA AWAL
+  php artisan migrate:fresh --seed
